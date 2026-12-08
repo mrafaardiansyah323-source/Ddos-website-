@@ -1,0 +1,3 @@
+# No mandatory dependencies. Standard library only.
+# Optional (SOCKS5 proxy support only):
+# PySocks>=1.7.1
