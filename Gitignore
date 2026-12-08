@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+flood.log
+proxy.txt
+cookies.json
+*.session
+.env
+venv/
+.idea/
+.vscode/
+.DS_Store
