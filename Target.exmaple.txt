@@ -1,0 +1,6 @@
+# Referensi URL target, tidak dibaca otomatis oleh script.
+# Simpan sebagai catatan target yang sudah diuji.
+#
+# http://example.org
+# https://target-two.example.net
+# https://target-three.example.net:8443/path
